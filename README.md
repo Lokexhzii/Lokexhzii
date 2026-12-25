@@ -1,1 +1,18 @@
-Hi, I'm Lokesh 👋 Aspiring Data Analyst and MCA graduate. I work with Excel, SQL and Python, and build web projects with HTML, CSS and JavaScript. Currently learning data analytics and building projects.
+# Hi, I'm Lokesh 👋
+
+## About
+Aspiring Data Analyst and MCA graduate. I work with Excel, SQL and Python, and build web projects with HTML, CSS and JavaScript. Currently learning data analytics and building projects.
+
+## Skills
+- Excel
+- SQL
+- Python
+- HTML
+- CSS
+- JavaScript
+
+## Projects
+- [Simon-says](https://github.com/Lokexhzii/Simon-says) — A memory-based Simon Says game built with HTML, CSS and JavaScript.
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/lokesh-zii
